@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "summary": "Sobre mí",
+    "experience": "Experiencia",
+    "skills": "Stack",
+    "education": "Educación",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "role1": "Tech Ops & Automation",
+    "role2": "Project Management",
+    "role3": "Vibe Coding",
+    "scroll": "Desplázate para explorar",
+    "download": "Descargar CV",
+    "location": "Área Metropolitana de Barcelona",
+    "available": "Disponible para nuevos retos"
+  },
+  "summary": {
+    "title": "Sobre mí",
+    "eyebrow": "Quién soy",
+    "lead": "Optimizo procesos de negocio y reduzco costes operativos mediante pipelines de automatización avanzados e infraestructura self-hosted.",
+    "body": "Apoyo el desarrollo y debugging acelerado con flujos AI-driven y vibe coding. Combino una visión técnica profunda de infraestructura, automatización y e-commerce con experiencia en gestión de proyectos ágiles y equipos multidisciplinares.",
+    "pills": {
+      "techops": "Tech Ops & Infra",
+      "ai": "AI & Vibe Coding",
+      "pm": "Project Management",
+      "web": "Web Dev"
+    }
+  },
+  "experience": {
+    "title": "Experiencia",
+    "eyebrow": "Trayectoria",
+    "present": "Actualidad",
+    "readMore": "Ver más",
+    "readLess": "Ver menos"
+  },
+  "skills": {
+    "title": "Stack & Skills",
+    "eyebrow": "Caja de herramientas",
+    "groups": {
+      "techops": "Tech Ops & Infraestructura",
+      "ai": "AI & Dev Flow",
+      "pm": "Project Management",
+      "web": "Web Development",
+      "marketing": "Marketing & Growth",
+      "languages": "Idiomas"
+    }
+  },
+  "education": {
+    "title": "Educación",
+    "eyebrow": "Formación"
+  },
+  "contact": {
+    "title": "Hablemos",
+    "eyebrow": "Contacto",
+    "lead": "¿Tienes un proyecto, infraestructura o pipeline que optimizar? Escríbeme.",
+    "phone": "Teléfono",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "blog": "Blog",
+    "copy": "Copiar"
+  },
+  "footer": {
+    "made": "Diseñado y desarrollado por Gonzalo Esteban · Vibe coded",
+    "rights": "Todos los derechos reservados"
+  },
+  "jobs": {
+    "ramblamanagement": {
+      "company": "RamblaManagement",
+      "role": "Especialista en Operaciones Técnicas y Administración",
+      "summary": "Rol híbrido que impulsa la eficiencia de la empresa combinando desarrollo web full-stack, automatización avanzada de workflows y administración financiera core para una empresa de gestión de artistas.",
+      "tech": "Tech Ops, Automatización & Infraestructura",
+      "techPoints": [
+        "Workflow Automation: arquitectura y despliegue de pipelines backend automatizados con n8n y APIs de Airtable para eliminar tareas manuales y agilizar la programación de contenidos.",
+        "Infraestructura & Self-Hosting: gestión de instalación y mantenimiento de sistemas self-hosted seguros en VPS privado usando Docker y Traefik como reverse proxy.",
+        "Cloud & Reducción de costes: migración del sistema de email marketing a una configuración propia de Sendy + Amazon SES, eliminando dependencias SaaS caras y generando ahorros mensuales sustanciales.",
+        "E-Commerce & Frontend: desarrollo y mantenimiento completo del store WooCommerce (rambladiscos.com), integración TPV y webs headless dinamizadas por APIs de base de datos.",
+        "Webs Headless Automatizadas: arquitectura headless custom para generar dinámicamente landing pages de artistas desde APIs de Airtable.",
+        "Gestión DNS & Infraestructura: dominios corporativos, enrutado DNS y servidor de email de negocio."
+      ],
+      "business": "Operaciones de Negocio & Finanzas",
+      "businessPoints": [
+        "Administración Financiera: procesos contables end-to-end, control de liquidez y treasury.",
+        "Facturación B2B & Nóminas: facturación corporativa vía B2B Router, presupuestos de contratos y ajustes de nómina para empleados y artistas.",
+        "Relaciones con stakeholders: comunicación directa con proveedores, clientes corporativos y stakeholders externos."
+      ],
+      "achievements": [
+        "CRM custom y catálogo de artistas en Airtable, eliminando costes de dev externo.",
+        "Reducción de overhead SaaS migrando a infraestructura self-hosted (Sendy/VPS).",
+        "Ciclos de desarrollo y debugging acelerados con flujos AI-driven."
+      ]
+    },
+    "klever-seo": {
+      "company": "Klever Software y Sistemas S.L",
+      "role": "SEO / Online Marketing Manager",
+      "summary": "Enfoque end-to-end en performance, optimización y estrategia para varios clientes eCommerce y proyectos internos.",
+      "points": [
+        "Gestión y optimización de campañas Google Ads.",
+        "Monitorización GA4, configuración de tracking e interpretación de datos.",
+        "Estrategia de Email Marketing, automatización y planificación de campañas.",
+        "Estrategia SEO on-page y audits técnicos.",
+        "Implementación de plantillas AI para creación automatizada de contenido de producto y categoría.",
+        "Technical Account Management & Optimización post-lanzamiento."
+      ],
+      "achievements": [
+        "Reacción ágil a incidencias críticas del sistema.",
+        "Gestión y retención eficiente de clientes SMB.",
+        " especializado en maximizar resultados con presupuestos cortos."
+      ],
+      "stack": "GA4, Search Console, Google Ads, Ubersuggest, Acrelianews, Prestashop",
+      "projects": "reinodejuguetes.com, compraetiquetas.com, milgrapas.es, decofiesta.eu"
+    },
+    "neonized": {
+      "company": "Neonized",
+      "role": "Director / Manager",
+      "summary": "Mi propio proyecto: lideré un equipo de hasta 12 content writers, construyendo un sello digital de música y uno de los sites nacionales (e internacionales) más populares de música electrónica underground.",
+      "points": [
+        "Gestión de contenido, fechas de publicación y actividad en redes.",
+        "Conocimiento técnico: WordPress, cPanel, CSS, HTML, SEO.",
+        "6.000+ seguidores en Facebook, 3.000+ en Twitter.",
+        "50k visitas/mes.",
+        "Gestión de eventos y artistas (algunos llegaron a Primavera Sound y Sónar - Vallès: Mario Nieto, Skygaze).",
+        "Comunicación con sellos, artistas y festivales internacionales.",
+        "DJing en clubs como Apolo o Razzmatazz.",
+        "Negociación con agencias para promocionar contenido (Coca-Cola, Burn, Volkswagen, Nokia, Ray-Ban, Heineken)."
+      ],
+      "achievements": [
+        "People Management",
+        "Content creation",
+        "Social Media",
+        "KPIs y métricas",
+        "Comunicación",
+        "Negociación",
+        "Organización de eventos",
+        "WordPress customization"
+      ]
+    },
+    "marfeel": {
+      "company": "Marfeel",
+      "role": "Customer Success / Project Manager",
+      "summary": "Project Management en el equipo de Onboarding de Customer Success. Gestión completa del proceso onboarding/desarrollo de nuevos clientes.",
+      "points": [
+        "Asistencia a publishers en sus primeros pasos con Marfeel: entender necesidades y cómo adaptarlas internamente.",
+        "Gestión de expectativas según objetivos de negocio.",
+        "Adelantarse a dificultades durante el desarrollo.",
+        "Liderazgo de comunicación cross-team entre ventas, desarrolladores y clientes.",
+        "Metodologías ágiles + JIRA.",
+        "Gestión de backlog y tareas.",
+        "Clientes worldwide.",
+        "Mercado actual: Este de Europa y España."
+      ],
+      "junior": { "role": "JavaScript, HTML & CSS", "summary": "Desarrollo frontend en producción." }
+    },
+    "kleversoft": {
+      "company": "KleverSoft",
+      "role": "Online Marketing Specialist & Web Developer",
+      "summary": "Empecé como Community Manager pero en semanas transicioné a desarrollo full-stack WordPress y gestión de e-commerces internos en Magento. Hibriración: Online Marketing + Web Development.",
+      "points": [
+        "Conocimiento técnico profundo de CMS y e-commerce (WordPress, Magento, PrestaShop).",
+        "Código custom y lógica backend en PHP.",
+        "KPIs de e-commerce, cross-selling y CRO.",
+        "CSS, HTML y SEO técnico.",
+        "Copywriting y content marketing para blog, catálogos y landing pages.",
+        "Estrategias de Email Marketing y automatización."
+      ],
+      "stack": "Google Ads, WordPress, Bootstrap, Magento, PrestaShop, Mailchimp, Sistrix, SEMrush, Google Analytics",
+      "projects": "gimnasticdetarragona.com, compraetiquetas.com, kleversoft.com, comprarbici.com"
+    },
+    "fundacion-once": {
+      "company": "Fundación ONCE / Grupo Fundosa",
+      "role": "Formador para discapacitados",
+      "summary": "Formador para el curso de Alfabetización Digital impartido por Remotelearning vía FSC INSERTA (Fundación ONCE) en Barcelona. Curso de iniciación a la informática e Internet para un grupo de 14 personas con discapacidades físicas en situación de desempleo."
+    },
+    "bros-group": {
+      "company": "Bros Group",
+      "role": "Selección de Personal",
+      "summary": "Eventualidad para proceso de selección de Repsol: criba curricular, entrevistas telefónicas y elaboración de informes (previamente 1 mes como becario)."
+    },
+    "accion-laboral": {
+      "company": "Acción Laboral",
+      "role": "Trainee",
+      "summary": "Técnico de Formación. Soporte a técnicos de formación y administración durante las prácticas del Posgrado en Gestión y Dirección de RRHH. Selección de candidatos para programas de Inserción de Forma y Contrata. Tarea comercial con objetivos."
+    },
+    "diari-tarragona": {
+      "company": "Diari de Tarragona",
+      "role": "Colaborador de redacción",
+      "summary": "Redacción de crónicas de partidos de fútbol de categorías inferiores. Responsable de una página en el Diario de los lunes."
+    },
+    "urv": {
+      "company": "Universitat Rovira i Virgili",
+      "role": "Trainee",
+      "summary": "Diferentes departamentos: Becas de plan estratégico (OSD ETSE y FCEP), Ayudante Imagen-Sonido (FCJ). Asistente al Congreso CIDUI como integrante del Área de Psicología Social de la URV, presentando el proyecto Fomento del autoempleo mediante la creación de equipos experimentales de estudiantes universitarios de últimos cursos."
+    }
+  },
+  "education-list": [
+    { "title": "Master, Human Resources", "place": "Universitat Rovira i Virgili", "period": "2010 - 2011" },
+    { "title": "Licenciatura de Psicología", "place": "Universitat Rovira i Virgili", "period": "2002 - 2010" }
+  ],
+  "skills-list": {
+    "techops": ["n8n", "Docker", "Traefik", "VPS", "Amazon SES", "Sendy", "Airtable", "Custom APIs", "DNS", "TPV"],
+    "ai": ["Vibe Coding", "Prompt Engineering", "AI-assisted coding", "Rapid Debugging"],
+    "pm": ["Agile (Scrum/Kanban)", "Jira", "Cross-team Communication", "KPIs", "Onboarding"],
+    "web": ["WordPress (Headless & WooCommerce)", "JavaScript", "PHP", "CSS", "HTML", "Magento", "PrestaShop"],
+    "marketing": ["Google Ads", "GA4", "Search Console", "Email Marketing", "SEO", "SEMrush", "Sistrix"],
+    "languages": ["Español", "Catalán", "Inglés", "Alemán", "Francés (Elemental)"]
+  },
+  "periods": {
+    "ramblamanagement": "Abr 2024 — Actualidad · 2 años 4 meses · España",
+    "klever-seo": "Sep 2022 — Dic 2023 · 1 año 4 meses · Tarragona",
+    "neonized": "May 2007 — Jul 2022 · 15 años 3 meses · Barcelona",
+    "marfeel": "Abr 2018 — Feb 2021 · 2 años 11 meses · Barcelona",
+    "marfeel-junior": "Dic 2017 — Abr 2018 · 5 meses · Barcelona",
+    "kleversoft": "Dic 2013 — Jun 2017 · 3 años 7 meses · Tarragona",
+    "fundacion-once": "Oct 2011 — Nov 2011 · 2 meses",
+    "bros-group": "Abr 2011 — May 2011 · 2 meses",
+    "accion-laboral": "Nov 2010 — Feb 2011 · 4 meses · Reus",
+    "diari-tarragona": "Sep 2005 — Jun 2010 · 4 años 10 meses",
+    "urv": "2005 — 2010 · 5 años"
+  },
+  "publications": "Fomento del autoempleo mediante la creación de equipos experimentales de estudiantes universitarios de últimos cursos — Gonzalo Esteban"
+}
